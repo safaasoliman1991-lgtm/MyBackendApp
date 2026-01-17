@@ -1,0 +1,49 @@
+@MyBackendApp_HostAddress = http://localhost:7178
+
+GET {{MyBackendApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+POST {{MyBackendApp_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  //LoginRequest
+}
+
+###
+
+POST {{MyBackendApp_HostAddress}}/api/auth/logout
+
+###
+
+POST {{MyBackendApp_HostAddress}}/api/auth/refresh
+
+###
+
+GET {{MyBackendApp_HostAddress}}/api/auth/status
+
+###
+
+POST {{MyBackendApp_HostAddress}}/api/logs/client-error
+Content-Type: application/json
+
+
+###
+
+GET {{MyBackendApp_HostAddress}}/api/users
+
+###
+
+GET {{MyBackendApp_HostAddress}}/api/users/admin
+
+###
+
+GET {{MyBackendApp_HostAddress}}/api/users/management
+
+###
+
+GET {{MyBackendApp_HostAddress}}/weatherforecast
+
+###
